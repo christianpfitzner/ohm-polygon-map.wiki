@@ -16,7 +16,7 @@
 
 For one wall, the points of the other three walls are outliers. *Sequential RANSAC* therefore removes the inliers of each wall it finds and runs again on the remaining points.
 
-> ✏️ **STUDENT 3.1** &nbsp; 💡 `python3 hint.py 3.1`
+> ✏️ **STUDENT 3.1** &nbsp; 📄 [`student/line_fitting.py`, line 108](https://github.com/christianpfitzner/ohm-polygon-map/blob/master/student/line_fitting.py#L108) &nbsp; 💡 `python3 hint.py 3.1`
 >
 > `find_lines(points, n, tau, iterations, min_inliers, rng)` repeats $`n`$ times:
 >

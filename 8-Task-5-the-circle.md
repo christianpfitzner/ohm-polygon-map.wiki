@@ -48,19 +48,19 @@ After the four walls, about 20 points are left. They lie on the object. RANSAC f
 
 > Your file this time: `student/circle_fitting.py`. In `fit_circle` the nine sums are already computed, and so is the check for points on a line.
 
-> ✏️ **STUDENT 5.1** &nbsp; 💡 `python3 hint.py 5.1`
+> ✏️ **STUDENT 5.1** &nbsp; 📄 [`student/circle_fitting.py`, line 33](https://github.com/christianpfitzner/ohm-polygon-map/blob/master/student/circle_fitting.py#L33) &nbsp; 💡 `python3 hint.py 5.1`
 >
 > `fit_circle(points)`: the six coefficients $`a_1, b_1, a_2, b_2, c_1, c_2`$ of (2.36).
 
-> ✏️ **STUDENT 5.2** &nbsp; 💡 `python3 hint.py 5.2`
+> ✏️ **STUDENT 5.2** &nbsp; 📄 [`student/circle_fitting.py`, line 39](https://github.com/christianpfitzner/ohm-polygon-map/blob/master/student/circle_fitting.py#L39) &nbsp; 💡 `python3 hint.py 5.2`
 >
 > `fit_circle(points)`: the centre with (2.37) and the radius with (2.38). Check with the exercise of the script: $`(0, 0)`$, $`(2, 0)`$, $`(0, 2)`$ give the centre $`(1, 1)`$ and $`\tilde r = \sqrt 2`$.
 
-> ✏️ **STUDENT 5.3** &nbsp; 💡 `python3 hint.py 5.3`
+> ✏️ **STUDENT 5.3** &nbsp; 📄 [`student/circle_fitting.py`, line 50](https://github.com/christianpfitzner/ohm-polygon-map/blob/master/student/circle_fitting.py#L50) &nbsp; 💡 `python3 hint.py 5.3`
 >
 > `circle_distance(point, circle)`: the distance of the *score* in the first script box.
 
-> ✏️ **STUDENT 5.4** &nbsp; 💡 `python3 hint.py 5.4`
+> ✏️ **STUDENT 5.4** &nbsp; 📄 [`student/circle_fitting.py`, line 66](https://github.com/christianpfitzner/ohm-polygon-map/blob/master/student/circle_fitting.py#L66) &nbsp; 💡 `python3 hint.py 5.4`
 >
 > `ransac_circle(points, tau, iterations, rng, r_max)`: as in `ransac_line`, the loop already draws three points and fits the circle through them; circles larger than `r_max` are skipped (three points almost on a line give a huge circle). You write *score* and *keep*, with `circle_distance`. The refit on all inliers at the end is given.
 

@@ -31,12 +31,12 @@ Run the node with `stage:=4`. What happens to the map? Look at $`m`$ of the wall
 > ```
 >
 > ```math
-> \alpha = \tfrac12 \operatorname{atan2}\!\left(-2\,q_{xy},\ q_y - q_x\right), \qquad r = \overline{\hat x}\cos\alpha + \overline{\hat y}\sin\alpha . \qquad\qquad (2.29)
+> \alpha = \tfrac12 \mathrm{atan2}\!\left(-2\,q_{xy},\ q_y - q_x\right), \qquad r = \overline{\hat x}\cos\alpha + \overline{\hat y}\sin\alpha . \qquad\qquad (2.29)
 > ```
 >
 > If $`r`$ comes out negative, add $`\pi`$ to $`\alpha`$ and flip the sign of $`r`$.
 
-> ✏️ **STUDENT Z.1** &nbsp; 💡 `python3 hint.py Z.1`
+> ✏️ **STUDENT Z.1** &nbsp; 📄 [`student/line_fitting.py`, line 139](https://github.com/christianpfitzner/ohm-polygon-map/blob/master/student/line_fitting.py#L139) &nbsp; 💡 `python3 hint.py Z.1`
 >
 > `fit_line_hesse(points)` in `line_fitting.py`: $`q_x, q_y, q_{xy}`$ with (2.25), then $`\alpha`$ and $`r`$ with (2.29). The means and the sign of $`r`$ are already handled. Test with `python3 check.py Z.1`, then run the node with `-p stage:=4 -p hesse:=true`: tasks 3 and 4 now use your function instead of `fit_line`.
 

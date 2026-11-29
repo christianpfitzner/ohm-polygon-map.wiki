@@ -33,7 +33,7 @@ The range to a wall changes from scan to scan, because the laser is noisy. RANSA
 > \tilde c = \frac 1n \sum_{i=1}^n \hat x_i . \qquad\qquad (2.18)
 > ```
 
-> ✏️ **STUDENT 0.1** &nbsp; 💡 `python3 hint.py 0.1`
+> ✏️ **STUDENT 0.1** &nbsp; 📄 [`student/line_fitting.py`, line 24](https://github.com/christianpfitzner/ohm-polygon-map/blob/master/student/line_fitting.py#L24) &nbsp; 💡 `python3 hint.py 0.1`
 >
 > `line_fitting.py`, `mean_and_std(values)`: the mean (2.18) and the sample standard deviation $`\sigma = \sqrt{\frac{1}{n-1}\sum_i (\hat x_i - \tilde c)^2}`$.
 

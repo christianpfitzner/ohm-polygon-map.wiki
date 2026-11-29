@@ -28,7 +28,7 @@ The RANSAC line goes through two noisy points. A least-squares line through all 
 > \tilde t = \overline{\hat y} - \tilde m\,\overline{\hat x} . \qquad\qquad (2.24)
 > ```
 
-> ✏️ **STUDENT 2.1** &nbsp; 💡 `python3 hint.py 2.1`
+> ✏️ **STUDENT 2.1** &nbsp; 📄 [`student/line_fitting.py`, line 84](https://github.com/christianpfitzner/ohm-polygon-map/blob/master/student/line_fitting.py#L84) &nbsp; 💡 `python3 hint.py 2.1`
 >
 > `fit_line(points)`: $`\tilde m`$ with (2.23) and $`\tilde t`$ with (2.24). The means $`\overline{\hat x}`$, $`\overline{\hat y}`$ are already computed.
 

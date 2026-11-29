@@ -22,7 +22,7 @@ m_1 x + t_1 = m_2 x + t_2 \quad\Rightarrow\quad x = \frac{t_2 - t_1}{m_1 - m_2},
 
 Four lines make six pairs. Two of these pairs are opposite walls, which are parallel and have no corner.
 
-> ✏️ **STUDENT 4.1** &nbsp; 💡 `python3 hint.py 4.1`
+> ✏️ **STUDENT 4.1** &nbsp; 📄 [`student/line_fitting.py`, line 122](https://github.com/christianpfitzner/ohm-polygon-map/blob/master/student/line_fitting.py#L122) &nbsp; 💡 `python3 hint.py 4.1`
 >
 > `intersect(l1, l2, min_angle)`: $`x`$ and $`y`$ with eq. (1). Parallel lines (an angle below `min_angle`) are already caught.
 
