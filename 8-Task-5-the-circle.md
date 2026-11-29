@@ -25,7 +25,7 @@ After the four walls, about 20 points are left. They lie on the object. RANSAC f
 > The circle that minimises $`\epsilon = \sum_i E_i^2`$ with $`E_i = (\hat x_i - \tilde x_0)^2 + (\hat y_i - \tilde y_0)^2 - \tilde r^2`$ needs no iteration. With the sums $`S_x = \sum \hat x_i`$, $`S_{xx} = \sum \hat x_i^2`$, $`S_{xy} = \sum \hat x_i \hat y_i`$, $`S_{xyy} = \sum \hat x_i \hat y_i^2`$ and so on, the centre solves a linear system:
 >
 > ```math
-> a_1 \tilde x_0 + b_1 \tilde y_0 = c_1, \qquad a_2 \tilde x_0 + b_2 \tilde y_0 = c_2, \tag{2.36}
+> a_1 \tilde x_0 + b_1 \tilde y_0 = c_1, \qquad a_2 \tilde x_0 + b_2 \tilde y_0 = c_2, \qquad\qquad (2.36)
 > ```
 >
 > ```math
@@ -37,11 +37,11 @@ After the four walls, about 20 points are left. They lie on the object. RANSAC f
 > ```
 >
 > ```math
-> \begin{pmatrix} \tilde x_0 \\ \tilde y_0 \end{pmatrix} = \frac{1}{a_1 b_2 - a_2 b_1} \begin{pmatrix} c_1 b_2 - c_2 b_1 \\ a_1 c_2 - a_2 c_1 \end{pmatrix}, \tag{2.37}
+> \begin{pmatrix} \tilde x_0 \\ \tilde y_0 \end{pmatrix} = \frac{1}{a_1 b_2 - a_2 b_1} \begin{pmatrix} c_1 b_2 - c_2 b_1 \\ a_1 c_2 - a_2 c_1 \end{pmatrix}, \qquad\qquad (2.37)
 > ```
 >
 > ```math
-> \tilde r = \sqrt{\tfrac{1}{n}\left(S_{xx} - 2\tilde x_0 S_x + n\tilde x_0^2 + S_{yy} - 2\tilde y_0 S_y + n\tilde y_0^2\right)} . \tag{2.38}
+> \tilde r = \sqrt{\tfrac{1}{n}\left(S_{xx} - 2\tilde x_0 S_x + n\tilde x_0^2 + S_{yy} - 2\tilde y_0 S_y + n\tilde y_0^2\right)} . \qquad\qquad (2.38)
 > ```
 >
 > For points on a line, $`a_1 b_2 - a_2 b_1 = 0`$ and there is no circle.

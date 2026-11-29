@@ -21,7 +21,7 @@ A scan of the room has points on four walls and on the object. A least-squares l
 > Repeat $`k`$ times: *sample* the minimum number of points (two for a line), *fit* the model, *score* it by its inliers, the points closer than $`\tau`$. *Keep* the model with the most inliers. To draw at least one all-inlier sample with probability $`p`$, with inlier ratio $`w`$ and sample size $`s`$:
 >
 > ```math
-> k = \frac{\log(1 - p)}{\log\left(1 - w^s\right)} . \tag{2.30}
+> k = \frac{\log(1 - p)}{\log\left(1 - w^s\right)} . \qquad\qquad (2.30)
 > ```
 
 > ✏️ **STUDENT 1.1** &nbsp; 💡 `python3 hint.py 1.1`

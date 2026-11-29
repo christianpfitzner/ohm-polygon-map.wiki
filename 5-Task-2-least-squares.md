@@ -21,11 +21,11 @@ The RANSAC line goes through two noisy points. A least-squares line through all 
 > The line $`y = \tilde m x + \tilde t`$ that minimises the squared error in $`y`$, $`\epsilon = \sum_i \big(\hat y_i - (\tilde m\,\hat x_i + \tilde t)\big)^2`$, has
 >
 > ```math
-> \tilde m = \frac{\sum\limits_{i=1}^n (\hat x_i - \overline{\hat x})(\hat y_i - \overline{\hat y})} {\sum\limits_{i=1}^n (\hat x_i - \overline{\hat x})^2}, \tag{2.23}
+> \tilde m = \frac{\sum\limits_{i=1}^n (\hat x_i - \overline{\hat x})(\hat y_i - \overline{\hat y})} {\sum\limits_{i=1}^n (\hat x_i - \overline{\hat x})^2}, \qquad\qquad (2.23)
 > ```
 >
 > ```math
-> \tilde t = \overline{\hat y} - \tilde m\,\overline{\hat x} . \tag{2.24}
+> \tilde t = \overline{\hat y} - \tilde m\,\overline{\hat x} . \qquad\qquad (2.24)
 > ```
 
 > ✏️ **STUDENT 2.1** &nbsp; 💡 `python3 hint.py 2.1`

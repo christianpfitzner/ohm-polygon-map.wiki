@@ -30,7 +30,7 @@ The range to a wall changes from scan to scan, because the laser is noisy. RANSA
 > The least-squares estimate of a constant from the readings $`\hat x_1 \dots \hat x_n`$ is their mean:
 >
 > ```math
-> \tilde c = \frac 1n \sum_{i=1}^n \hat x_i . \tag{2.18}
+> \tilde c = \frac 1n \sum_{i=1}^n \hat x_i . \qquad\qquad (2.18)
 > ```
 
 > ✏️ **STUDENT 0.1** &nbsp; 💡 `python3 hint.py 0.1`

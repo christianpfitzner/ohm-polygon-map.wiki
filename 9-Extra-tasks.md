@@ -27,11 +27,11 @@ Run the node with `stage:=4`. What happens to the map? Look at $`m`$ of the wall
 > **📖 Lecture script, section 2.2.3, orthogonal least squares and the Hesse normal form**
 >
 > ```math
-> q_x = \sum_{i=1}^n (\hat x_i - \overline{\hat x})^2, \qquad q_y = \sum_{i=1}^n (\hat y_i - \overline{\hat y})^2, \qquad q_{xy} = \sum_{i=1}^n (\hat x_i - \overline{\hat x})(\hat y_i - \overline{\hat y}), \tag{2.25}
+> q_x = \sum_{i=1}^n (\hat x_i - \overline{\hat x})^2, \qquad q_y = \sum_{i=1}^n (\hat y_i - \overline{\hat y})^2, \qquad q_{xy} = \sum_{i=1}^n (\hat x_i - \overline{\hat x})(\hat y_i - \overline{\hat y}), \qquad\qquad (2.25)
 > ```
 >
 > ```math
-> \alpha = \tfrac12 \operatorname{atan2}\!\left(-2\,q_{xy},\ q_y - q_x\right), \qquad r = \overline{\hat x}\cos\alpha + \overline{\hat y}\sin\alpha . \tag{2.29}
+> \alpha = \tfrac12 \operatorname{atan2}\!\left(-2\,q_{xy},\ q_y - q_x\right), \qquad r = \overline{\hat x}\cos\alpha + \overline{\hat y}\sin\alpha . \qquad\qquad (2.29)
 > ```
 >
 > If $`r`$ comes out negative, add $`\pi`$ to $`\alpha`$ and flip the sign of $`r`$.

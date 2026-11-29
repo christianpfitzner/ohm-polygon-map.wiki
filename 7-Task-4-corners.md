@@ -17,7 +17,7 @@
 Two walls meet in a corner: where both line equations hold,
 
 ```math
-m_1 x + t_1 = m_2 x + t_2 \quad\Rightarrow\quad x = \frac{t_2 - t_1}{m_1 - m_2}, \qquad y = m_1 x + t_1 . \tag{1}
+m_1 x + t_1 = m_2 x + t_2 \quad\Rightarrow\quad x = \frac{t_2 - t_1}{m_1 - m_2}, \qquad y = m_1 x + t_1 . \qquad\qquad (1)
 ```
 
 Four lines make six pairs. Two of these pairs are opposite walls, which are parallel and have no corner.
