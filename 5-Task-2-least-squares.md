@@ -28,9 +28,21 @@ The RANSAC line goes through two noisy points. A least-squares line through all 
 > \tilde t = \overline{\hat y} - \tilde m\,\overline{\hat x} . \qquad\qquad (2.24)
 > ```
 
-> ✏️ **STUDENT 2.1** &nbsp; 📄 [`student/line_fitting.py`, line 84](https://github.com/christianpfitzner/ohm-polygon-map/blob/master/student/line_fitting.py#L84) &nbsp; 💡 `python3 hint.py 2.1`
+> ✏️ **STUDENT 2.1** &nbsp; 📄 [`student/line_fitting.py`, lines 81–85](https://github.com/christianpfitzner/ohm-polygon-map/blob/master/student/line_fitting.py#L81-L85) &nbsp; 💡 `python3 hint.py 2.1`
 >
 > `fit_line(points)`: $`\tilde m`$ with (2.23) and $`\tilde t`$ with (2.24). The means $`\overline{\hat x}`$, $`\overline{\hat y}`$ are already computed.
+>
+> <details><summary>Placeholder 2.1 in <code>student/line_fitting.py</code></summary>
+>
+> ```python
+> # slope (eq. 2.23) and offset (eq. 2.24) of the line with the smallest squared errors;
+> # the means of both coordinates are already above
+> # TODO STUDENT 2.1
+> raise NotImplementedError("STUDENT 2.1")
+> return m, t
+> ```
+>
+> </details>
 
 `python3 check.py 2` also tries the exercise of the script: the points $`(0, 1.1)`$, $`(1, 2.9)`$, $`(2, 5.2)`$, $`(3, 6.8)`$ give $`\tilde m = 1.94`$ and $`\tilde t = 1.09`$.
 

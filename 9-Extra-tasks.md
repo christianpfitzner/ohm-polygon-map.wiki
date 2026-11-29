@@ -36,9 +36,20 @@ Run the node with `stage:=4`. What happens to the map? Look at $`m`$ of the wall
 >
 > If $`r`$ comes out negative, add $`\pi`$ to $`\alpha`$ and flip the sign of $`r`$.
 
-> ✏️ **STUDENT Z.1** &nbsp; 📄 [`student/line_fitting.py`, line 139](https://github.com/christianpfitzner/ohm-polygon-map/blob/master/student/line_fitting.py#L139) &nbsp; 💡 `python3 hint.py Z.1`
+> ✏️ **STUDENT Z.1** &nbsp; 📄 [`student/line_fitting.py`, lines 136–139](https://github.com/christianpfitzner/ohm-polygon-map/blob/master/student/line_fitting.py#L136-L139) &nbsp; 💡 `python3 hint.py Z.1`
 >
 > `fit_line_hesse(points)` in `line_fitting.py`: $`q_x, q_y, q_{xy}`$ with (2.25), then $`\alpha`$ and $`r`$ with (2.29). The means and the sign of $`r`$ are already handled. Test with `python3 check.py Z.1`, then run the node with `-p stage:=4 -p hesse:=true`: tasks 3 and 4 now use your function instead of `fit_line`.
+>
+> <details><summary>Placeholder Z.1 in <code>student/line_fitting.py</code></summary>
+>
+> ```python
+> # the three sums of deviations from the means (eq. 2.25), then the angle of the normal and the
+> # distance of the line from the laser (eq. 2.29)
+> # TODO STUDENT Z.1
+> raise NotImplementedError("STUDENT Z.1")
+> ```
+>
+> </details>
 
 > **👁 What you should see**
 >

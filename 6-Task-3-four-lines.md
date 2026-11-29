@@ -16,7 +16,7 @@
 
 For one wall, the points of the other three walls are outliers. *Sequential RANSAC* therefore removes the inliers of each wall it finds and runs again on the remaining points.
 
-> ✏️ **STUDENT 3.1** &nbsp; 📄 [`student/line_fitting.py`, line 108](https://github.com/christianpfitzner/ohm-polygon-map/blob/master/student/line_fitting.py#L108) &nbsp; 💡 `python3 hint.py 3.1`
+> ✏️ **STUDENT 3.1** &nbsp; 📄 [`student/line_fitting.py`, lines 104–108](https://github.com/christianpfitzner/ohm-polygon-map/blob/master/student/line_fitting.py#L104-L108) &nbsp; 💡 `python3 hint.py 3.1`
 >
 > `find_lines(points, n, tau, iterations, min_inliers, rng)` repeats $`n`$ times:
 >
@@ -27,6 +27,18 @@ For one wall, the points of the other three walls are outliers. *Sequential RANS
 > 5. append `(line, inliers)` to `lines`.
 >
 > You write steps 3 to 5, three lines.
+>
+> <details><summary>Placeholder 3.1 in <code>student/line_fitting.py</code></summary>
+>
+> ```python
+> # 3. make the rough line of RANSAC exact: least squares on its inliers (task 2)
+> # 4. with the exact line, part the points that are left into this wall's points and the rest
+> # 5. keep the wall together with its points
+> # TODO STUDENT 3.1
+> raise NotImplementedError("STUDENT 3.1")
+> ```
+>
+> </details>
 
 Run the node with `stage:=3`. Each wall gets its own colour. Fill in table 3: $`N`$ is the number of points at the start of the round (round 1: all points, the node prints them; then subtract the inliers of the round before), $`n`$ the inliers of the line found, $`w = n/N`$, and $`k`$ the iterations (2.30) would ask for with this $`w`$.
 

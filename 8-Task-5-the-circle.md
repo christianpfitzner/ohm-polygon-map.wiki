@@ -48,21 +48,65 @@ After the four walls, about 20 points are left. They lie on the object. RANSAC f
 
 > Your file this time: `student/circle_fitting.py`. In `fit_circle` the nine sums are already computed, and so is the check for points on a line.
 
-> ✏️ **STUDENT 5.1** &nbsp; 📄 [`student/circle_fitting.py`, line 33](https://github.com/christianpfitzner/ohm-polygon-map/blob/master/student/circle_fitting.py#L33) &nbsp; 💡 `python3 hint.py 5.1`
+> ✏️ **STUDENT 5.1** &nbsp; 📄 [`student/circle_fitting.py`, lines 31–33](https://github.com/christianpfitzner/ohm-polygon-map/blob/master/student/circle_fitting.py#L31-L33) &nbsp; 💡 `python3 hint.py 5.1`
 >
 > `fit_circle(points)`: the six coefficients $`a_1, b_1, a_2, b_2, c_1, c_2`$ of (2.36).
+>
+> <details><summary>Placeholder 5.1 in <code>student/circle_fitting.py</code></summary>
+>
+> ```python
+> # the coefficients of the linear system for the centre (eq. 2.36), from the sums above
+> # TODO STUDENT 5.1
+> raise NotImplementedError("STUDENT 5.1")
+> ```
+>
+> </details>
 
-> ✏️ **STUDENT 5.2** &nbsp; 📄 [`student/circle_fitting.py`, line 39](https://github.com/christianpfitzner/ohm-polygon-map/blob/master/student/circle_fitting.py#L39) &nbsp; 💡 `python3 hint.py 5.2`
+> ✏️ **STUDENT 5.2** &nbsp; 📄 [`student/circle_fitting.py`, lines 37–40](https://github.com/christianpfitzner/ohm-polygon-map/blob/master/student/circle_fitting.py#L37-L40) &nbsp; 💡 `python3 hint.py 5.2`
 >
 > `fit_circle(points)`: the centre with (2.37) and the radius with (2.38). Check with the exercise of the script: $`(0, 0)`$, $`(2, 0)`$, $`(0, 2)`$ give the centre $`(1, 1)`$ and $`\tilde r = \sqrt 2`$.
+>
+> <details><summary>Placeholder 5.2 in <code>student/circle_fitting.py</code></summary>
+>
+> ```python
+> # the centre from the inverse of the 2x2 matrix (eq. 2.37), then the radius (eq. 2.38)
+> # TODO STUDENT 5.2
+> raise NotImplementedError("STUDENT 5.2")
+> return x0, y0, r
+> ```
+>
+> </details>
 
-> ✏️ **STUDENT 5.3** &nbsp; 📄 [`student/circle_fitting.py`, line 50](https://github.com/christianpfitzner/ohm-polygon-map/blob/master/student/circle_fitting.py#L50) &nbsp; 💡 `python3 hint.py 5.3`
+> ✏️ **STUDENT 5.3** &nbsp; 📄 [`student/circle_fitting.py`, lines 47–51](https://github.com/christianpfitzner/ohm-polygon-map/blob/master/student/circle_fitting.py#L47-L51) &nbsp; 💡 `python3 hint.py 5.3`
 >
 > `circle_distance(point, circle)`: the distance of the *score* in the first script box.
+>
+> <details><summary>Placeholder 5.3 in <code>student/circle_fitting.py</code></summary>
+>
+> ```python
+> # how far the point is off the circle line: its distance to the centre against the radius,
+> # inside counts the same as outside
+> # TODO STUDENT 5.3
+> raise NotImplementedError("STUDENT 5.3")
+> return d
+> ```
+>
+> </details>
 
-> ✏️ **STUDENT 5.4** &nbsp; 📄 [`student/circle_fitting.py`, line 66](https://github.com/christianpfitzner/ohm-polygon-map/blob/master/student/circle_fitting.py#L66) &nbsp; 💡 `python3 hint.py 5.4`
+> ✏️ **STUDENT 5.4** &nbsp; 📄 [`student/circle_fitting.py`, lines 63–66](https://github.com/christianpfitzner/ohm-polygon-map/blob/master/student/circle_fitting.py#L63-L66) &nbsp; 💡 `python3 hint.py 5.4`
 >
 > `ransac_circle(points, tau, iterations, rng, r_max)`: as in `ransac_line`, the loop already draws three points and fits the circle through them; circles larger than `r_max` are skipped (three points almost on a line give a huge circle). You write *score* and *keep*, with `circle_distance`. The refit on all inliers at the end is given.
+>
+> <details><summary>Placeholder 5.4 in <code>student/circle_fitting.py</code></summary>
+>
+> ```python
+> # score: the points close enough to this circle (no helper here, but task 5.3 gives the distance)
+> # keep: as in ransac_line, the circle most points agree with is the new best circle
+> # TODO STUDENT 5.4
+> raise NotImplementedError("STUDENT 5.4")
+> ```
+>
+> </details>
 
 Run the node with `stage:=5`. The node uses $`w = 0.5`$, so $`k = 35`$.
 

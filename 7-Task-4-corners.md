@@ -22,9 +22,20 @@ m_1 x + t_1 = m_2 x + t_2 \quad\Rightarrow\quad x = \frac{t_2 - t_1}{m_1 - m_2},
 
 Four lines make six pairs. Two of these pairs are opposite walls, which are parallel and have no corner.
 
-> ✏️ **STUDENT 4.1** &nbsp; 📄 [`student/line_fitting.py`, line 122](https://github.com/christianpfitzner/ohm-polygon-map/blob/master/student/line_fitting.py#L122) &nbsp; 💡 `python3 hint.py 4.1`
+> ✏️ **STUDENT 4.1** &nbsp; 📄 [`student/line_fitting.py`, lines 120–123](https://github.com/christianpfitzner/ohm-polygon-map/blob/master/student/line_fitting.py#L120-L123) &nbsp; 💡 `python3 hint.py 4.1`
 >
 > `intersect(l1, l2, min_angle)`: $`x`$ and $`y`$ with eq. (1). Parallel lines (an angle below `min_angle`) are already caught.
+>
+> <details><summary>Placeholder 4.1 in <code>student/line_fitting.py</code></summary>
+>
+> ```python
+> # the corner lies on both lines: first where along the axis they are equally high, then that height
+> # TODO STUDENT 4.1
+> raise NotImplementedError("STUDENT 4.1")
+> return x, y
+> ```
+>
+> </details>
 
 The given `room_corners(lines, intersect)` calls your `intersect` on all pairs, drops the `None`s and orders the corners around their centre, so that they form a polygon. Run the node with `stage:=4`. RViz draws the room polygon in red with the length of each side; the node also prints the angles at the corners.
 

@@ -33,9 +33,20 @@ The range to a wall changes from scan to scan, because the laser is noisy. RANSA
 > \tilde c = \frac 1n \sum_{i=1}^n \hat x_i . \qquad\qquad (2.18)
 > ```
 
-> ✏️ **STUDENT 0.1** &nbsp; 📄 [`student/line_fitting.py`, line 24](https://github.com/christianpfitzner/ohm-polygon-map/blob/master/student/line_fitting.py#L24) &nbsp; 💡 `python3 hint.py 0.1`
+> ✏️ **STUDENT 0.1** &nbsp; 📄 [`student/line_fitting.py`, lines 22–25](https://github.com/christianpfitzner/ohm-polygon-map/blob/master/student/line_fitting.py#L22-L25) &nbsp; 💡 `python3 hint.py 0.1`
 >
 > `line_fitting.py`, `mean_and_std(values)`: the mean (2.18) and the sample standard deviation $`\sigma = \sqrt{\frac{1}{n-1}\sum_i (\hat x_i - \tilde c)^2}`$.
+>
+> <details><summary>Placeholder 0.1 in <code>student/line_fitting.py</code></summary>
+>
+> ```python
+> # the mean of the values (eq. 2.18), and the sample standard deviation: how far they scatter around it
+> # TODO STUDENT 0.1
+> raise NotImplementedError("STUDENT 0.1")
+> return mean, std
+> ```
+>
+> </details>
 
 Run the node with `stage:=0`. It collects beam 250 over 100 scans (5 s), which hits the lower wall at a right angle ([fig. 1](Home#1-overview)). It prints the mean, $`\sigma`$ and $`\tau = 3\sigma`$. Repeat with another beam, e.g. `-p noise_beam:=90`.
 
