@@ -76,7 +76,7 @@ Every task starts with a box *Running*: what terminals 1 and 2 run. It ends with
 python3 hint.py 1.3
 ```
 
-`python3 hint.py` alone shows the hints you have opened. A new hint opens only after you have tried the block yourself, and not within 5 minutes of the one before.
+`python3 hint.py` alone shows the hints you have opened. The first hint of a block opens at once, the next one only after a try of your own (the `raise` line is gone) and five minutes after the previous one.
 
 <img src="images/pipeline.png" alt="pipeline">
 
